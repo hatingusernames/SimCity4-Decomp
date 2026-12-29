@@ -1,0 +1,1 @@
+004DA7A0	hatingusernames	Typed tutorial task, zone manager and cell regions retain rel 0.026. Only register/order residue: currentZoneType load and test use eax instead of edi. pat_prm.py --time 60 compiled 2250 variants without improvement.
